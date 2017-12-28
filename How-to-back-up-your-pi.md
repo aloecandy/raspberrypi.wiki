@@ -18,10 +18,11 @@ use dd to make a backup image
 
 ## restore the image
 
+```bash
 sudo umount /dev/sdb1 /dev/sdb2
 sudo dcfldd if=imagename.img of=/dev/sdb
 sudo sync
-
+```
 resize partition
 sudo gparted
 

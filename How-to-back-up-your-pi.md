@@ -8,14 +8,10 @@
 
 ## make a back up 
 
-use dd to make a backup image
+`sudo fdisk -l /dev/sdb`로 end섹터 확인
 
-`dd bs=4M if=/dev/sdb of=backup.img`
-
-## resize the image
-이걸로 백업이 되긴 했지만 용량이 너무 큼. 줄여야함.
-
-이미지
+end섹터까지만 이미지 백업
+`dd bs=512 count=endsector if=/dev/sdb of=backup.img`
 
 ## restore the image
 
@@ -25,7 +21,7 @@ sudo umount /dev/sdb1 /dev/sdb2
 sudo dcfldd if=imagename.img of=/dev/sdb
 sudo sync
 ```
-resize partition
+이후 파티션 다시 리사이즈해줌
 ```bash
 sudo gparted
 ```

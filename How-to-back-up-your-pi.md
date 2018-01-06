@@ -11,7 +11,7 @@
 `sudo fdisk -l /dev/sdb`로 end섹터 확인
 
 end섹터까지만 이미지 백업
-`dd bs=512 count=endsector if=/dev/sdb of=backup.img`
+`sudo dcfldd bs=512 count=endsector if=/dev/sdb of=backup.img`
 
 ## restore the image
 

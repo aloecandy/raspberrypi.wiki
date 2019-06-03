@@ -10,7 +10,9 @@
 
 `$ sudo  nano /etc/rc.local`
 
-exit 0 위에 경로 적어줌. 예를 들어`sudo /home/pi/auto.sh`
+exit 0 위에 경로 적어줌. 예를 들어`/home/pi/auto.sh`
+
+user 변경이 필요하다면 `su pi -c "/home/pi/auto.sh"`
 
 # 방법2 /etc/profile 수정
 
